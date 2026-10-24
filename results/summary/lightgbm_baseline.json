@@ -1,0 +1,17 @@
+{
+  "model": "LightGBM",
+  "selected_configuration": "A7_transaction_plus_30min",
+  "selection_metric": "Validation PR-AUC",
+  "feature_count": 49,
+  "test_metrics": {
+    "roc_auc": 0.8589,
+    "pr_auc": 0.4413
+  },
+  "temporal_features": [
+    "card1_previous_30min_count",
+    "card2_previous_30min_count",
+    "addr1_previous_30min_count",
+    "DeviceInfo_previous_30min_count"
+  ],
+  "evaluation_note": "Test results were examined during development and should be treated as exploratory, not as an untouched final evaluation."
+}

@@ -1,0 +1,30 @@
+{
+  "experiment": "Standard RAG vs. Class-Aware RAG",
+  "evaluation_sample_size": 2000,
+  "class_distribution": {
+    "legitimate": 1930,
+    "fraudulent": 70
+  },
+  "standard_rag": {
+    "accuracy": 0.9125,
+    "precision": 0.1223,
+    "fraud_recall": 0.2429,
+    "f1_score": 0.1627,
+    "mean_latency_seconds": 1.14,
+    "non_empty_evidence_rate": 0.077
+  },
+  "class_aware_rag": {
+    "accuracy": 0.5095,
+    "precision": 0.0521,
+    "fraud_recall": 0.7571,
+    "f1_score": 0.0975,
+    "mean_latency_seconds": 1.532,
+    "non_empty_evidence_rate": 0.5075
+  },
+  "interpretation": {
+    "standard_rag": "Higher accuracy and precision in this exploratory sample.",
+    "class_aware_rag": "Higher fraud recall, with substantially more false positives.",
+    "evidence_limitation": "A non-empty evidence field does not establish explanation correctness or faithfulness."
+  },
+  "evaluation_note": "Exploratory results from a 2000-row sample. These results are not directly comparable with LightGBM metrics calculated on the full test partition."
+}
