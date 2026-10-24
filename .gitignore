@@ -52,3 +52,6 @@ models/
 
 # RAG experiment outputs
 **/*rag_test*.csv
+
+# Experimental outputs are local by default
+results/
