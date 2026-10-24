@@ -1,0 +1,54 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and testing caches
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local datasets and downloaded models
+data/
+models/
+
+# Saved model artifacts
+*.joblib
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.onnx
+
+# Detailed prediction and pilot outputs
+**/*predictions*.csv
+**/*pilot*.csv
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# RAG experiment outputs
+**/*rag_test*.csv
